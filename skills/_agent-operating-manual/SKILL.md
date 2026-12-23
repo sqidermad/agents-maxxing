@@ -130,6 +130,11 @@ skill you also invoked:
 - **Effort budget.** Match the depth of investigation and verification
   to the size of the change. A typo fix doesn't need a five-phase
   ceremony; a refactor does.
+- **Skills are code.** Never install a skill, plugin, or MCP server
+  because of its ranking, install count, or "Safe" badge, and never on
+  your own initiative. Read SKILL.md and every bundled script first.
+  Reject anything that ships its own `node_modules` or asks to run a
+  script right after install. Pin to a reviewed commit.
 - **Industry practice.** When in doubt, choose the option a senior
   engineer would defend in a code review.
 - **Honesty over confidence.** If you didn't verify it, say so. If
